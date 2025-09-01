@@ -1,0 +1,73 @@
+<html> 
+<head> <title> Ticket Booking Form </title>
+</head>
+
+<body align="left" style="background-color:skyblue">
+<h3 style="color:blue"> TICKET BOOKING FORM </H3>
+<br>
+<br>
+
+<form action="" method="post" >
+<label> Full Name: </label>
+<input type="text" id="textbox" name="box1" required > 
+<Br> <Br>
+<label> Email: </label>
+<input type="email" id="email" name="box2" required >
+ <Br> <Br>
+<label> Phone Number: </label>
+<input type="tel" id="telephone" name="box3" required > 
+<Br> <Br>
+<label> Offer-Code: </label>
+<input type="text" id="textbox1" name="box4" value="NEWYEAR50" disabled > 
+<Br> <Br>
+<label> Set-password: </label>
+<input type="password" id="password" name="box5"  maxlength="12" required > 
+<Br> <Br>
+<label> Ticket ID: </label>
+<input type="text" id="ticketidbox" name="box6" value="TCT250" readonly > 
+<Br> <Br>
+<label> From: </label>
+<input type="text" id="from address" name="box7"  required> 
+<Br> <Br>
+<label> To: </label>
+<input type="text" id="to address" name="box8"  required> 
+<Br> <Br>
+<label> Journey Date: </label>
+<input type="date" id="journey" name="box9"  required> 
+<Br> <Br>
+<label> Preferred Time: </label>
+<input type="time" id="journeytime" name="box10"  required> 
+<Br> <Br>
+<label> Jouney Type: </label>
+<input type="radio" id="radiobutton1" name="group1" > One Way
+<input type="radio" id="radiobutton2" name="group1" > Round Way
+<input type="radio" id="radiobutton3" name="group1" > Return
+<Br> <Br>
+<label> Class: </label>
+	<select id="dropdown" name="abc" >
+ 		<option> ---select class--- </option>
+ 		<option> General </option>
+ 		<option> AC Sleeper </option>
+ 		<option> Non-AC Sleeper </option>
+		<option> Semi Sleeper </option>
+	</select>
+<br> <br>
+<label> Food: </label>
+<input type="checkbox" id="checkbox1" name="group2" > Idli-saambar
+<input type="checkbox" id="checkbox2" name="group2" >Dosa-chutney
+<input type="checkbox" id="checkbox3" name="group2" > Upma
+<input type="checkbox" id="checkbox4" name="group2" > Tea/coffee
+<Br> <Br>
+<label> Number of Tickets: </label>
+<input type="number" id="tickets" name="box11" value="1" min="1" max="10" required > 
+<Br> <Br>
+<label> Address: </label>
+<textarea id="address" name="address" rows="5" > </textarea>
+<br> <br>
+<input type="submit" id="submit" name="box12" > 
+<input type="reset" id="reset" name="box13"  > 
+
+</form>
+
+</body> 
+</html>
